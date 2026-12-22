@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Shriram Gupta</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Shriram Gupta, AI Engineer in Bengaluru. Production RAG, multi-agent systems and computer vision.">
+<meta property="og:title" content="Shriram Gupta, AI Engineer">
+<meta property="og:description" content="Production RAG, multi-agent systems and computer vision.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://guptashriram12.github.io/">
+<meta property="og:image" content="https://guptashriram12.github.io/shriram.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231c43c4'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='14' font-weight='700' text-anchor='middle' fill='white'%3ESG%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f7ff,#0a0f2a);--card:light-dark(#fff,#131a3f);--ink:light-dark(#0c1540,#eef1ff);--soft:light-dark(#465080,#b3bce6);--line:light-dark(#d5dcf5,#2b376f);--a:light-dark(#1c43c4,#9db1ff);--m:light-dark(#d01553,#ff7fa8);--wash:light-dark(#e7ecff,#1c2657);--mw:light-dark(#ffe3ec,#46193a);--mono:"JetBrains Mono",ui-monospace,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;background:radial-gradient(900px 700px at 100% 8%,light-dark(#d5e0ff,#1a2768),transparent 70%),radial-gradient(800px 800px at 0 38%,light-dark(#ffe3ec,#331538),transparent 70%),radial-gradient(900px 800px at 100% 75%,light-dark(#dbe3ff,#18245f),transparent 70%),var(--bg)}
+h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.025em;text-wrap:balance;font-weight:800}ul,ol{padding:0;list-style:none}
+h2{font-size:clamp(32px,4.6vw,48px)}h3{font-size:clamp(21px,2.3vw,25px)}
+.in{max-width:1088px;margin:auto;width:calc(100% - 32px)}section{padding-block:clamp(44px,6vw,76px)}
+.k{font:600 14px/1.4 var(--mono);color:var(--m);margin-bottom:10px}.lead{color:var(--soft);max-width:62ch;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:0 14px 34px light-dark(#1c43c414,#0006);padding:clamp(18px,2.4vw,26px)}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.tags li{font:13px/1 var(--mono);padding:7px 9px;border-radius:7px;background:var(--wash)}
+mark{font:600 14px var(--mono);background:var(--mw);color:var(--m);padding:2px 6px;border-radius:5px;white-space:nowrap}
+.art{position:relative;margin-block:16px;border-radius:16px;background:var(--wash);overflow:hidden}.art canvas{display:block;width:100%}.art span{position:absolute;left:14px;bottom:8px;font:13px var(--mono);color:var(--soft)}
+a{color:var(--a)}button{font-family:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--m);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;min-height:66px;gap:6px}header a{color:var(--soft);text-decoration:none;padding:10px;border-radius:9px;font-size:16px}header nav{display:flex}header nav a.on{background:var(--card);color:var(--ink);font-weight:700}
+.me{display:flex;align-items:center;gap:10px;margin-right:auto;color:var(--ink)!important;font-weight:800;font-size:19px!important;padding-left:0!important;white-space:nowrap}.me i{font:700 14px/32px inherit;font-family:inherit;font-style:normal;width:32px;text-align:center;border-radius:9px;background:var(--a);color:var(--card)}
+#theme{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center}#theme svg{width:19px}
+@media(max-width:800px){header nav a:not(.s){display:none}}@media(max-width:400px){.me i{display:none}header a{padding:10px 7px}}
+#side{position:fixed;right:18px;top:50%;translate:0 -50%;z-index:4;display:grid}#side a{display:block;padding:9px 0 9px 14px}#side a::before{content:"";display:block;margin-left:auto;width:14px;height:2px;background:var(--soft);opacity:.5;transition:.3s}#side a.on::before{width:26px;background:var(--m);opacity:1}@media(max-width:1200px){#side{display:none}}
+#home{position:relative;padding-block:clamp(30px,4vw,56px);border-bottom:1px solid var(--line);overflow:hidden}#hero{position:absolute;inset:0;width:100%;height:100%}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+h1{font-size:clamp(46px,7.4vw,82px);line-height:1;min-height:1em}h1 b{color:var(--a);font-weight:800}
+.role{font-size:clamp(20px,2.3vw,25px);color:var(--soft);margin-top:16px}.role b{color:var(--ink)}
+.now{font:16px/1.6 var(--mono);color:var(--soft);margin-top:12px;min-height:26px}.now b{color:var(--ink);font-weight:600}.now i{display:inline-block;width:2px;height:20px;background:var(--m);vertical-align:-4px;margin-left:3px;animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+.hero .bio{max-width:60ch;margin-top:12px}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:24px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;font-size:16px;text-decoration:none;transition:translate .2s}.btn:hover{translate:0 -2px}.btn.p{background:var(--m);border-color:var(--m);color:var(--card)}
+.pill{display:inline-block;font:14px/1 var(--mono);padding:10px 13px;border-radius:20px;background:var(--card);border:1px solid var(--line)}.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pic{text-align:center}.pic img{display:block;width:min(100%,236px);height:auto;aspect-ratio:1;object-fit:cover;object-position:top;border-radius:32px;border:4px solid var(--card);box-shadow:0 18px 44px light-dark(#1c43c433,#0008);margin:0 auto 14px}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.pic{order:-1;text-align:left;display:flex;align-items:center;gap:14px}.pic img{width:118px;margin:0;border-radius:24px}}
+</style>
+<header><div class="in"><a class="me" href="#home"><i>SG</i>Shriram Gupta</a><nav aria-label="Sections"><a href="#experience">Experience</a><a class="s" href="#projects">Projects</a><a href="#vision">Vision</a><a href="#skills">Education</a><a class="s" href="#contact">Contact</a></nav><button id="theme" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500Z"/></svg></button></div></header>
+<nav id="side" aria-label="Page sections"></nav>
+<main>
+<section id="home"><canvas id="hero" aria-hidden="true"></canvas><div class="in hero"><div>
+<p class="k">GenAI, RAG, multi-agent systems, computer vision</p><h1 aria-label="Shriram Gupta" id="name">Shriram <b>Gupta</b></h1>
+<p class="role">AI Engineer at <b>Evalueserve</b></p><p class="now">I work on <b id="type">agentic RAG</b><i></i></p>
+<p class="bio">I build GenAI systems that people use at work: RAG over <b>700K+ documents</b>, agents that carry out multi-step tasks, and the evaluation and telemetry behind them. Before that I took a <b>real estate vision system</b> from raw client photos to a finished property listing.</p>
+<div class="go"><a class="btn p" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Get in touch</a><a class="btn" href="Shriram_Gupta_Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6"/></svg>Resume</a><a class="btn" href="https://github.com/guptashriram12"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.500 3 5.500 6 5.500-.39.49-.68 1.050-.85 1.650-.17.6-.22 1.230-.15 1.850v4M9 18c-4.510 2-5-2-7-2"/></svg>GitHub</a><a class="btn" href="https://www.linkedin.com/in/shriram-gupta-1a3823231/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a></div>
+<div class="pills"><span class="pill">M.Sc Physics, IIT Delhi</span><span class="pill">4.5 years in AI</span></div></div>
+<div class="pic"><img src="shriram.jpg" width="768" height="960" alt="Shriram Gupta, smiling, in a blue blazer and black shirt"><span class="pill">Bengaluru, India</span></div></div></section>
+
+<style>
+#impact{padding-bottom:0;padding-top:28px}.nums{padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:hidden}.nums div{padding:22px 20px 26px;border-left:1px solid var(--line);position:relative}.nums div:first-child{border:0}.nums div::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--m);transform-origin:left;animation:gr 1.800s both}@keyframes gr{from{transform:scaleX(0)}}
+.nums dt{font:600 14px var(--mono);color:var(--m)}.nums .n{font-size:clamp(32px,4vw,44px);font-weight:800;line-height:1.15;letter-spacing:-.03em}.nums dd+dd{color:var(--soft);font-size:16px;line-height:1.4}
+@media(max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div:nth-child(3){border-left:0}.nums div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section id="impact" aria-label="Impact"><dl class="in card nums">
+<div><dt>RBOT</dt><dd class="n" data-n="700" data-s="K+">700K+</dd><dd>documents behind the research assistant</dd></div>
+<div><dt>RBOT</dt><dd class="n" data-n="50" data-s="%">50%</dd><dd>lower latency under concurrent load</dd></div>
+<div><dt>Banking agents</dt><dd class="n" data-n="75" data-s="%">75%</dd><dd>faster end-to-end case processing</dd></div>
+<div><dt>Real estate vision</dt><dd class="n" data-n="300" data-s="K">300K</dd><dd>client photos in the room classifier's data</dd></div></dl></section>
+
+<style>
+.tl{margin-top:30px;display:grid;gap:26px}.job{position:relative;margin-left:44px}.job::before{content:"";position:absolute;left:-41px;top:8px;width:16px;height:16px;border-radius:50%;border:3px solid var(--m);background:var(--bg);z-index:1}.job::after{content:"";position:absolute;left:-33px;top:26px;bottom:-34px;width:2px;background:linear-gradient(var(--m),var(--line))}.job:last-child::after{bottom:0}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px}.hd p{color:var(--soft)}.hd time{font:14px/2 var(--mono);color:var(--soft)}
+.pts{display:grid;gap:10px}.pts li{padding-left:22px;position:relative;max-width:88ch}.pts li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:2px;background:var(--m)}
+.h170 canvas{height:170px}@media(max-width:600px){.job{margin-left:26px}.job::before{left:-29px}.job::after{left:-21px}}
+</style>
+<section id="experience"><div class="in"><p class="k">Experience</p><h2>From property photos to enterprise agents</h2><p class="lead">4.5 years of building and shipping AI, first across vision, RAG and SQL chatbots, now on agentic systems.</p><div class="tl">
+<article class="card job"><div class="hd"><div><h3>AI Engineer</h3><p><b>Evalueserve</b>, Bengaluru, full time</p></div><time>Aug 2025 to present</time></div>
+<div class="art h170"><canvas id="c-rag" role="img" aria-label="Illustration: a question goes through planner, retrieval, reranking and answer"></canvas><span>Illustration: agentic RAG</span></div><ul class="pts">
+<li>Core engineer on <b>RBOT</b>, an enterprise agentic RAG research assistant, and contributor to a <b>multi-agent banking recall system</b>.</li>
+<li>Built <b>document summarization agents</b>, benchmarking cloud LLMs on quality, latency and cost to choose the production models.</li>
+<li>Put <b>end-to-end telemetry</b> across production LLM pipelines to track token usage, latency and retrieval metrics.</li>
+<li>Developed multi-agent workflows with LangChain, LangGraph and MCP, including an <b>MCP server</b> that exposes <mark>4 services</mark> as tools agents can call.</li></ul>
+<ul class="tags"><li>LangGraph</li><li>LangChain</li><li>MCP</li><li>PydanticAI</li><li>Haystack</li><li>Weaviate</li><li>LLM telemetry</li></ul></article>
+<article class="card job"><div class="hd"><div><h3>AI/ML Engineer</h3><p><b>SapidBlue Technologies</b>, Gurugram, full time</p></div><time>Jun 2022 to May 2025</time></div>
+<div class="art h170"><canvas id="c-sql" role="img" aria-label="Illustration: a plain-language question becomes a SQL query"></canvas><span>Illustration: language to SQL</span></div><ul class="pts">
+<li>Delivered an <b>end-to-end computer vision and LLM pipeline</b> for real estate listings on <mark>~300K images</mark>, <a href="#vision">shown step by step below</a>.</li>
+<li>Built an enterprise <b>multi-source RAG chatbot</b> over documents, videos and webpages.</li>
+<li>Developed a <b>RAG-based security posture analyzer</b>, lifting Context Recall <mark>60% → 75%</mark>.</li>
+<li>Built a <b>natural-language-to-SQL chatbot</b> for MySQL with schema retrieval, self-correcting SQL and guardrails.</li>
+<li>Built an <b>LLM Q&amp;A system over Excel data</b> with embedding-based schema retrieval, served through a Django REST API.</li></ul>
+<ul class="tags"><li>PyTorch</li><li>ResNet</li><li>YOLOv8</li><li>CLIP</li><li>LangChain</li><li>Qdrant</li><li>Django</li><li>MySQL</li></ul></article>
+<article class="card job"><div class="hd"><div><h3>M.Sc Physics</h3><p><b>Indian Institute of Technology, Delhi</b>, CGPA 8.43 / 10</p></div><time>2020 to 2022</time></div>
+<div class="art h170"><canvas id="c-spin" role="img" aria-label="Live Ising model simulation, a grid of spins flipping"></canvas><span>Live: Ising model</span></div><ul class="pts"><li>Coursework in probability theory, matrix theory, numerical analysis and statistical mechanics.</li></ul></article></div></div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.pj{display:flex;flex-direction:column;transition:translate .25s}.pj:hover{translate:0 -4px}.pj>p{color:var(--soft);font-size:16px;margin-top:10px}.pj .k{margin-bottom:8px}.pj .art canvas{height:150px}.pj .tags{margin-top:auto;padding-top:16px}
+.bars{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:6px}.bars h4{font:14px var(--mono);color:var(--soft)}.b{display:grid;grid-template-columns:78px minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:15px}.b i{height:10px;border-radius:5px;background:var(--wash);overflow:hidden}.b i::before{content:"";display:block;height:100%;width:var(--w);background:var(--soft);opacity:.6;border-radius:5px}.b.hi i::before{background:var(--m);opacity:1}.b b{text-align:right;font:600 14px var(--mono)}.b.hi b{color:var(--m)}
+.go2 .b i::before{animation:gr 1.2s both;transform-origin:left}
+.st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}.st b{display:block;font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.2}.st div{font-size:14px;line-height:1.35;color:var(--soft)}.st b{color:var(--ink)}
+@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projects"><div class="in"><p class="k">Projects</p><h2>RAG and agents, measured</h2><p class="lead">Four systems I built or contributed to at work. The bars are drawn to scale.</p><div class="grid">
+<article class="card pj"><p class="k">Agentic RAG</p><h3>RBOT, enterprise research assistant</h3><p>Planner, retrieval and execution agents answer questions for concurrent enterprise users. ColBERT MaxSim late interaction sits inside the MiniLM reranker, and HNSW filtering in Weaviate keeps metadata filters fast.</p><div class="art"><canvas id="c-max" role="img" aria-label="Illustration: MaxSim token matrix, best match highlighted in each row"></canvas><span>MaxSim reranking</span></div>
+<div class="bars"><h4>End-to-end latency</h4><div class="b">Before<i style="--w:100%"></i><b>~50 s</b></div><div class="b hi">After<i style="--w:50%"></i><b>~25 s</b></div></div><div class="st"><div><b>~10%</b>better answer relevance from ColBERT</div><div><b>~5%</b>better recall and precision from chunking and decomposition</div><div><b>2 suites</b>RAGAS and DeepEval</div></div><ul class="tags"><li>Haystack</li><li>Weaviate</li><li>LangGraph</li><li>ColBERT</li><li>RAGAS</li><li>DeepEval</li></ul></article>
+<article class="card pj"><p class="k">Hybrid retrieval</p><h3>Multi-source RAG chatbot</h3><p>One chatbot for documents, videos and webpages. Whisper transcribes the videos, then everything is chunked, embedded and searched with dense vectors and BM25 together.</p><div class="art"><canvas id="c-src" role="img" aria-label="Illustration: documents, video and web pages flow as chunks into a vector store"></canvas><span>Sources to vectors</span></div>
+<div class="bars"><h4>Recall@5</h4><div class="b">Before<i style="--w:71%"></i><b>71%</b></div><div class="b hi">After<i style="--w:84%"></i><b>84%</b></div></div><div class="st"><div><b>50%</b>lower latency with async multi-query</div><div><b>3 types</b>of source in one index</div><div><b>HyDE</b>query expansion, then reranking</div></div><ul class="tags"><li>LangChain</li><li>Qdrant</li><li>Weaviate</li><li>Whisper</li><li>BM25</li></ul></article>
+<article class="card pj"><p class="k">Multi-agent</p><h3>Transaction tracing and recall</h3><p>A supervisor hands banking recall work to specialist agents. I contributed to the architecture and developed worker agents, with retries, fallbacks and response verification.</p><div class="art"><canvas id="c-sup" role="img" aria-label="Illustration: a supervisor sends tasks to four agents: extract, transaction, eligibility and recall"></canvas><span>Supervisor and 4 agents</span></div>
+<div class="bars"><h4>Manual effort per case</h4><div class="b">Before<i style="--w:100%"></i><b>100%</b></div><div class="b hi">After<i style="--w:40%"></i><b>40%</b></div></div><div class="st"><div><b>60%</b>less manual case handling</div><div><b>75%</b>faster case processing</div><div><b>4 agents</b>extract, transaction, eligibility, recall</div></div><ul class="tags"><li>LangGraph</li><li>PydanticAI</li></ul></article>
+<article class="card pj"><p class="k">Security</p><h3>Security posture analyzer</h3><p>Classifies how complex a security question is, splits it into sub-queries and retrieves evidence with fine-tuned embeddings. Risk flagging and remediation are automated.</p><div class="art"><canvas id="c-sec" role="img" aria-label="Illustration: one query splits into sub-queries that find matching evidence"></canvas><span>Query decomposition</span></div>
+<div class="bars"><h4>Context Recall</h4><div class="b">Before<i style="--w:60%"></i><b>60%</b></div><div class="b hi">After<i style="--w:75%"></i><b>75%</b></div></div><div class="st"><div><b>+15 pts</b>Context Recall</div><div><b>Tuned</b>embeddings for the domain</div><div><b>Auto</b>risk flags and remediation</div></div><ul class="tags"><li>RAG</li><li>Fine-tuned embeddings</li><li>Query classification</li></ul></article></div></div></section>
+
+<style>
+#pv{height:360px}.steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:18px}.steps button{min-height:48px;padding:8px 4px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:15px;font-weight:700;line-height:1.15;position:relative;overflow:hidden}.steps button[aria-pressed=true]{background:var(--a);color:var(--card);border-color:var(--a)}
+.say{display:flex;justify-content:space-between;gap:20px;align-items:start}.say h3{margin-bottom:6px}.say p{color:var(--soft);max-width:66ch;min-height:3.2em}.say button{flex:none}
+@media(max-width:800px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:600px){#pv{height:400px}.say{display:grid}.say button{justify-self:start}.say p{min-height:5em}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="vision"><div class="in"><p class="k">Computer vision</p><h2>Real estate photos in, property listing out</h2><p class="lead">An end-to-end pipeline I built at SapidBlue on ~300K raw client images. Pick a step, or let it play.</p>
+<div class="card" style="margin-top:28px"><div class="say"><div aria-live="off"><h3 id="pt"></h3><p id="pd"></p></div><button class="btn" id="pp">Pause</button></div><div class="art"><canvas id="pv" role="img" aria-label="Animated pipeline: raw photos, preprocessing, clustering, data creation, training, testing, listing"></canvas></div><div class="steps" id="steps"></div>
+<ul class="tags"><li>PyTorch</li><li>ResNet</li><li>YOLOv8</li><li>CLIP</li><li>LLM</li><li>Django</li></ul></div></div></section>
+
+<style>
+.mh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}.flt{display:flex;flex-wrap:wrap;gap:8px}.flt button,#pre button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);font-size:15px;font-weight:500}.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}#cards .card{padding:18px}#cards h3{font-size:20px}#cards p:not(.k){color:var(--soft);font-size:16px;margin-top:8px}#cards .art{margin:0 0 14px}#cards canvas{height:84px}#cards [hidden]{display:none}
+@media(max-width:900px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#cards{grid-template-columns:minmax(0,1fr)}}
+.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center}#f{display:flex;gap:8px;margin-top:20px}#q{flex:1;font:inherit;min-height:48px;padding:0 18px;border:1px solid var(--soft);border-radius:24px;background:var(--bg);color:var(--ink)}#pre{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#out{margin-top:20px;min-height:290px}#out li{padding:12px 0;border-top:1px solid var(--line)}#out b{display:flex;justify-content:space-between;gap:12px}#out b span{color:var(--m);font:600 14px/1.8 var(--mono);white-space:nowrap}#out p{color:var(--soft);font-size:16px}
+#map{width:100%;height:auto;display:block}#map text{fill:var(--ink);font-size:15px;font-weight:700;text-anchor:middle}#map circle{fill:var(--a);opacity:.4}#map circle.on{fill:var(--m);opacity:1}#map line{stroke:var(--m);stroke-width:2.5}#map .q{fill:var(--ink);opacity:1}
+@media(max-width:800px){.ask{grid-template-columns:minmax(0,1fr)}#out{min-height:0}}
+</style>
+<section id="more"><div class="in"><div class="mh"><h2>More work</h2><div class="flt" id="flt" role="group" aria-label="Filter work"></div></div><div id="cards"></div>
+<div class="card ask" id="ask" style="margin-top:18px"><div><h3>Ask my resume</h3><p class="lead">A small working retriever: BM25 runs in your browser and returns the closest passages.</p><form id="f"><input id="q" aria-label="Question about Shriram's work" value="How did you improve recall?" autocomplete="off"><button class="btn p">Search</button></form><div id="pre"></div><ol id="out" aria-live="polite"></ol></div><svg id="map" viewBox="0 0 520 480" role="img" aria-label="Map of resume passages; lines run from the question to the passages it matched"></svg></div></div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:18px;margin-top:28px;align-items:stretch}.edu .big{font-size:clamp(56px,8vw,88px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--a);margin-top:28px}.edu p{color:var(--soft)}.sk{display:grid;gap:18px}.sk h3{font-size:18px}.sk .tags{margin-top:8px}
+@media(max-width:760px){.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills"><div class="in"><p class="k">Education and skills</p><h2>Physics training, AI practice</h2><div class="edu"><div class="card"><h3>M.Sc Physics</h3><p style="margin-top:8px">Indian Institute of Technology, Delhi<br>2020 to 2022</p><p class="big">8.43</p><p>CGPA out of 10</p></div><div class="card sk" id="sk"></div></div></div></section>
+
+<style>
+#contact{border-top:1px solid var(--line)}.ct{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}.ls{display:grid;gap:10px}.ls .card{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:18px;color:var(--ink);text-decoration:none}.ls a{color:var(--ink);text-decoration:none}.btn svg,.ls svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.btn svg{margin-right:9px}.ls svg{color:var(--m)}.ls .card>a,.ls .card>span{flex:1}button.card{font:inherit;text-align:left;width:100%}.ls small{display:block;font:14px var(--mono);color:var(--soft);overflow-wrap:anywhere}.ls .btn{min-height:44px;padding:0 14px}
+#end{height:206px}@media(max-width:700px){#end{height:412px}}footer{padding:8px 0 34px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section id="contact"><div class="in"><div class="ct"><div><p class="k">Contact</p><h2>Working on RAG, agents or vision? Let's talk.</h2><p class="lead">Email is the best way to reach me.</p></div><div class="ls"><div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><a href="mailto:shriramgupta87@gmail.com"><b>Email</b><small>shriramgupta87@gmail.com</small></a><button class="btn" id="copy">Copy</button></div><a class="card" href="https://www.linkedin.com/in/shriram-gupta-1a3823231/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg><span><b>LinkedIn</b><small>in/shriram-gupta-1a3823231</small></span></a><a class="card" href="https://github.com/guptashriram12"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.500 3 5.500 6 5.500-.39.49-.68 1.050-.85 1.650-.17.6-.22 1.230-.15 1.850v4M9 18c-4.510 2-5-2-7-2"/></svg><span><b>GitHub</b><small>github.com/guptashriram12</small></span></a><a class="card" href="Shriram_Gupta_Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6"/></svg><span><b>Resume</b><small>Two pages, PDF</small></span></a></div></div>
+<h3 style="margin-top:44px">Document Q&amp;A, from file to answer</h3><div class="art"><canvas id="end" role="img" aria-label="Animated document Q&amp;A: a document is read, chunked and embedded, searched with dense vectors and BM25, then reranked into an answer"></canvas></div></div></section></main>
+<footer><div class="in">© 2026 Shriram Gupta</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,root=document.documentElement;
+// ---------- static lists ----------
+$('sk').innerHTML=[['GenAI and NLP','RAG,Agentic AI,LangGraph,LangChain,Haystack,PydanticAI,MCP,A2A,Embeddings,Reranking,BM25,LoRA,QLoRA,RAGAS,DeepEval'],['Machine learning','PyTorch,TensorFlow,scikit-learn,Transformers,Computer vision,Object detection'],['Databases and vector search','Weaviate,Qdrant,HNSW,MySQL,PostgreSQL,MongoDB'],['Data and serving','NumPy,Pandas,PySpark,Django,FastAPI,Flask'],['Infrastructure','Docker,Kubernetes,AWS,Azure,MLflow,Linux,Git'],['Languages','Python,SQL,Bash']].map(([h,l])=>`<div><h3>${h}</h3><ul class="tags">${l.split(',').map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const W5=[['Agents','m-mcp','MCP server','Exposes 4 services as tools that agents can call.'],['Agents','m-sum','Document summarization agents','Cloud LLMs benchmarked on quality, latency and cost before picking the production models.'],['Data','m-tel','LLM telemetry','Token usage, latency and retrieval metrics tracked across production pipelines.'],['Data','m-xls','Q&amp;A over Excel','Schema retrieval turns plain language into queries, served through a Django REST API.'],['Data','m-sql','SQL chatbot for MySQL','Schema retrieval, SQL that corrects itself, and guardrails.'],['Agents','m-fly','Travel-Agent','A basic LangGraph agent that searches flights and hotels, with a Streamlit app. <a href="https://github.com/guptashriram12/Travel-Agent">View repository</a>']];
+$('cards').innerHTML=W5.map(c=>`<article class="card" data-g="${c[0]}"><div class="art"><canvas id="${c[1]}" aria-hidden="true"></canvas></div><h3>${c[2]}</h3><p>${c[3]}</p></article>`).join('');
+$('flt').innerHTML=['All','Agents','Data'].map((g,i)=>`<button aria-pressed="${!i}">${g}</button>`).join('');
+$('flt').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('flt').children)x.setAttribute('aria-pressed',x===b);for(const c of $('cards').children)c.hidden=b.textContent!=='All'&&c.dataset.g!==b.textContent};
+// ---------- canvas kit ----------
+const probe=document.createElement('i');probe.hidden=true;document.body.append(probe);const P={};
+const pal=()=>{for(const k of['ink','soft','line','a','m','card','wash']){probe.style.color=`var(--${k})`;P[k]=getComputedStyle(probe).color}};pal();
+const cl=x=>Math.max(0,Math.min(1,x)),sg=(t,a,b)=>cl((t-a)/(b-a)),ez=x=>x<.5?4*x*x*x:1-(-2*x+2)**3/2,mix=(a,b,k)=>a+(b-a)*k;
+let c;const F='"Schibsted Grotesk",system-ui,sans-serif';
+const tx=(s,x,y,col=P.ink,al='center',z=13,w=600)=>{c.font=`${w} ${z}px ${F}`;c.textAlign=al;c.textBaseline='middle';c.fillStyle=col;c.fillText(s,x,y)};
+const dt=(x,y,r,col)=>{c.beginPath();c.arc(x,y,Math.max(0,r),0,7);c.fillStyle=col;c.fill()};
+const ln=(x1,y1,x2,y2,col=P.line,w=1.5)=>{c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.strokeStyle=col;c.lineWidth=w;c.stroke()};
+const bx=(x,y,w,h,r,f,s,l=1.5)=>{c.beginPath();c.roundRect(x,y,w,h,r);if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=l;c.stroke()}};
+const al=(a,f)=>{const o=c.globalAlpha;c.globalAlpha=o*cl(a);f();c.globalAlpha=o};
+const rnd=n=>{const x=Math.sin(n*127.1+31.7)*43758.5453;return x-Math.floor(x)};
+const S=[];const add=(id,still,fn)=>S.push({el:$(id),fn,still,on:false});
+const paint=(s,t)=>{const e=s.el,w=e.clientWidth,h=e.clientHeight,d=Math.min(2,devicePixelRatio||1);if(!w)return;if(e.width!==Math.round(w*d)||e.height!==Math.round(h*d)){e.width=Math.round(w*d);e.height=Math.round(h*d)}c=e.getContext('2d');c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,w,h);c.globalAlpha=1;s.fn(w,h,t)};
+// ---------- hero: network behind the name, retrieval cloud behind the portrait ----------
+add('hero',3,(W,H,t)=>{const wide=W>700,L=[4,6,7,6,4],x0=W*.03,x1=wide?W*.64:W*.97,N=L.map((n,i)=>Array.from({length:n},(_,j)=>[mix(x0,x1,i/4),H*(.5+(j-(n-1)/2)*.13)]));
+const ph=(t*.55)%6;al(wide?.4:.22,()=>{for(let i=0;i<4;i++)for(const a of N[i])for(const b of N[i+1])ln(a[0],a[1],b[0],b[1],P.line,1)});
+al(wide?.28:.16,()=>N.forEach((l,i)=>l.forEach(([x,y])=>{const g=Math.max(0,1-Math.abs(ph-i)*1.6);dt(x,y,4+3*g,g>.05?P.m:P.soft)})));
+const li=Math.floor(ph),f=ph-li;if(li<4)al(wide?.45:.25,()=>{for(let k=0;k<7;k++){const a=N[li][k%N[li].length],b=N[li+1][Math.floor(rnd(k+li*9+Math.floor(t/11)*3)*N[li+1].length)];dt(mix(a[0],b[0],f),mix(a[1],b[1],f),2.5,P.m)}});
+if(!wide)return;const pt=i=>[W*(.68+.32*rnd(i))+6*Math.sin(t*.4+i),H*(.04+.92*rnd(i+99))+6*Math.cos(t*.35+i*2)],cy=Math.floor(t/4.5),u=t%4.500,q=[W*(.70+.26*rnd(cy*7+3)),H*(rnd(cy+5)>.5?.12:.88)];
+const D=Array.from({length:84},(_,i)=>pt(i)),near=D.map((p,i)=>[i,Math.hypot(p[0]-q[0],p[1]-q[1])]).sort((a,b)=>a[1]-b[1]).slice(0,5).map(x=>x[0]);
+al(.45,()=>D.forEach(p=>dt(p[0],p[1],2.4,P.soft)));al(sg(u,.2,.6)*(1-sg(u,3.900,4.400)),()=>{near.forEach((i,k)=>{const g=ez(sg(u,.6+k*.15,1.200+k*.15));ln(q[0],q[1],mix(q[0],D[i][0],g),mix(q[1],D[i][1],g),P.a,1.8);if(g>=1)dt(D[i][0],D[i][1],4.5,P.a)});dt(q[0],q[1],6.500,P.m);tx('query',q[0],q[1]-16,P.m)})});
+// ---------- agentic RAG ----------
+add('c-rag',5,(W,H,t)=>{const u=t%7,n=['Planner','Retrieval','Rerank','Answer'],y=58,X=i=>W*(.13+i*.247),k=u/1.500;
+for(let i=0;i<3;i++){ln(X(i),y,X(i+1),y,P.line,2);const g=sg(k,i+.5,i+1);if(g>0)ln(X(i),y,mix(X(i),X(i+1),g),y,P.m,2.5)}
+n.forEach((s,i)=>{const on=k>i;dt(X(i),y,17,on?P.m:P.card);if(!on){c.strokeStyle=P.soft;c.lineWidth=1.5;c.stroke()}tx(String.fromCharCode(10003),X(i),y+1,on?P.card:'transparent','center',15,800);tx(s,X(i),y-32,P.ink)});
+const dn=Math.floor(W/17),win=[.18,.43,.71].map(v=>Math.floor(v*dn));for(let i=0;i<dn;i++){const hit=win.includes(i),s=k>1&&k<2&&Math.abs((k-1)*dn-i)<2,up=hit&&k>2?ez(sg(k,2,2.500))*14:0;bx(8+i*17,104-up,12,17,2,hit&&k>1+i/dn?P.a:s?P.m:P.card,P.line,1)}});
+// ---------- language to SQL ----------
+add('c-sql',7,(W,H,t)=>{const u=t%9,q='Which cities had the most orders?',s=['SELECT city, COUNT(*) AS n','FROM orders GROUP BY city','ORDER BY n DESC LIMIT 5'],wide=W>560,z=wide?15:13;tx(q.slice(0,Math.floor(u*18)),18,26,P.ink,'left',z,700);
+const T=['orders','city','date'];if(wide){[['customers',['id','name','plan']],['orders',['id','city','date']],['items',['id','sku','qty']]].forEach(([h,r],i)=>{const x=W*.52+i*W*.155,on=i===1&&u>2.300;bx(x,18,W*.14,92,8,P.card,on?P.m:P.line,on?2.5:1.500);tx(h,x+10,35,on?P.m:P.ink,'left',13,700);r.forEach((f,j)=>tx(f,x+10,57+j*18,on&&j===1?P.m:P.soft,'left',13,500))})}
+let n=Math.floor((u-3)*26);s.forEach((l,i)=>{if(n>0)tx(l.slice(0,n),18,58+i*24,P.a,'left',z,600);n-=l.length});if(u>6.400)al(sg(u,6.400,6.900),()=>tx('Query checked',W-18,H-18,P.m,'right',14,700))});
+// ---------- Ising model (Metropolis) ----------
+{const nx=96,ny=17,sp=Int8Array.from({length:nx*ny},(_,i)=>rnd(i>>2)>.5?1:-1);const sw=k=>{while(k--){const i=Math.floor(Math.random()*nx*ny),x=i%nx,y=(i-x)/nx,d=2*sp[i]*(sp[y*nx+(x+1)%nx]+sp[y*nx+(x+nx-1)%nx]+sp[((y+1)%ny)*nx+x]+sp[((y+ny-1)%ny)*nx+x]);if(d<=0||Math.random()<Math.exp(-d/2.35))sp[i]=-sp[i]}};sw(40000);
+add('c-spin',0,(W,H)=>{if(!calm)sw(260);const z=Math.max(8,W/nx),h=138/ny;for(let y=0;y<ny;y++)for(let x=0;x*z<W&&x<nx;x++){c.fillStyle=sp[y*nx+x]>0?P.a:P.card;c.fillRect(x*z,y*h,z-1,h-1)}})}
+// ---------- project cards ----------
+add('c-max',4,(W,H,t)=>{const u=t%6,R=4,C=Math.min(12,Math.floor((W-120)/24)),z=20,x0=(W-C*24)/2+20,y0=18;for(let r=0;r<R;r++){let b=0,bi=0;for(let i=0;i<C;i++){const v=rnd(r*31+i*7+Math.floor(t/6)*13);if(v>b){b=v;bi=i}}tx('q'+(r+1),x0-16,y0+r*25+10,P.soft);for(let i=0;i<C;i++){const v=rnd(r*31+i*7+Math.floor(t/6)*13),g=sg(u,i*.08+r*.300,i*.08+r*.300+.3),win=i===bi&&u>2.300+r*.300;bx(x0+i*24,y0+r*25,z,z,4,P.card);al(g*(win?1:v*.55),()=>bx(x0+i*24,y0+r*25,z,z,4,win?P.m:P.a))}}});
+add('c-src',2,(W,H,t)=>{const Y=[28,66,104],n=['PDF','Video','Web'],sx=46,vx=W-64;n.forEach((s,i)=>{bx(sx-32,Y[i]-14,64,28,8,P.card,P.a);tx(s,sx,Y[i])});for(let i=0;i<18;i++){const g=(t*.28+i/18)%1,s=i%3,k=ez(cl(g*1.05)),x=mix(sx+38,vx-32,g),y=mix(Y[s],66+(rnd(i)-.5)*30,k);bx(x,y-4,14,8,2,P.a)}c.strokeStyle=P.m;c.lineWidth=2;c.fillStyle=P.card;c.beginPath();c.roundRect(vx-30,28,60,76,[14,14,14,14]);c.fill();c.stroke();for(let i=0;i<14;i++)dt(vx-20+rnd(i+4)*40,48+rnd(i+40)*48,2.500+Math.max(0,Math.sin(t*3+i))*1.500,P.m);tx('Vectors',vx,120,P.ink)});
+add('c-sup',2.2,(W,H,t)=>{const n=['Extract','Transaction','Eligibility','Recall'],X=i=>W*(.14+i*.24),sx=W/2;n.forEach((s,i)=>{const act=Math.floor(t/1.200)%4===i,g=(t%1.200)/1.200;ln(sx,38,X(i),84,act?P.m:P.line,act?2.5:1.500);if(act){const k=g<.5?g*2:2-g*2;dt(mix(sx,X(i),k),mix(38,84,k),5,P.m)}dt(X(i),84,11,act?P.m:P.a);tx(s,X(i),107,P.ink,'center',W<340?12:13)});bx(sx-50,12,100,30,10,P.m);tx('Supervisor',sx,28,P.card,'center',14,700)});
+add('c-sec',4,(W,H,t)=>{const u=t%6,qx=44,mx=W*.45,dx=W*.8,Y=[26,64,102];Y.forEach((y,i)=>{const g=ez(sg(u,.4+i*.200,1.200+i*.200)),e=ez(sg(u,1.600+i*.300,2.500+i*.300));ln(qx,64,mix(qx,mx,g),mix(64,y,g),P.a,2);if(g>=1){dt(mx,y,8,P.a);ln(mx,y,mix(mx,dx-16,e),y,P.m,2)}for(let j=0;j<4;j++){const hit=e>=1&&j===0;bx(dx-12+j*18,y-9,13,18,3,hit?P.m:P.card,P.line,1)}});dt(qx,64,15,P.m);tx('?',qx,65,P.card,'center',16,800)});
+// ---------- small cards ----------
+add('m-mcp',1,(W,H,t)=>{const x=W/2;for(let i=0;i<4;i++){const px=x+[-90,-40,40,90][i],py=i%3?20:42+0,k=(t*.7+i*.25)%1;ln(x,60,px,py,P.a);dt(mix(x,px,k),mix(60,py,k),3.500,P.m);bx(px-9,py-9,18,18,5,P.card,P.a)}dt(x,60,12,P.m)});
+add('m-sum',2,(W,H,t)=>{const k=ez(sg(t%4,.8,2)),x=W/2-90;for(let i=0;i<6;i++){const keep=i<2;al(keep?1:1-k,()=>bx(x,14+i*10+(keep?k*18:0),[180,150,170,120,175,90][i],5,2.500,keep&&k>.5?P.m:P.a))}});
+add('m-tel',3,(W,H,t)=>{[P.a,P.m].forEach((col,j)=>{c.beginPath();for(let x=12;x<W-12;x+=4){const s=x*.035+t*1.200,y=(j?54:30)+9*Math.sin(s*(j?1:1.700)+j)+4*Math.sin(s*3.100);x===12?c.moveTo(x,y):c.lineTo(x,y)}c.strokeStyle=col;c.lineWidth=2.200;c.stroke()})});
+add('m-xls',2,(W,H,t)=>{const C=7,z=30,x=(W-C*z)/2,q=Math.floor(t*.8)%C,r=Math.floor(t*.5)%4;for(let i=0;i<C;i++)for(let j=0;j<4;j++){const on=i===q&&j===r;bx(x+i*z,8+j*17,z-3,14,2,on?P.m:i===q||j===r?P.line:P.card,P.line,1)}});
+add('m-sql',3,(W,H,t)=>{const s=['SELEC * FROM orders','SELECT * FROM orders'],u=t%5,b=u>2.500;tx(s[+b],W/2,34,b?P.a:P.soft,'center',16,700);if(!b){if(u>1)ln(W/2-78,46,W/2-28,46,P.m,2.500)}else tx('corrected',W/2,60,P.m,'center',13)});
+add('m-fly',1.8,(W,H,t)=>{const k=ez((t*.3)%1),x0=W/2-90,x1=W/2+90,y=k=>62-170*k*(1-k);c.setLineDash([4,5]);c.beginPath();for(let i=0;i<=20;i++){const v=i/20;i?c.lineTo(mix(x0,x1,v),y(v)):c.moveTo(x0,y(0))}c.strokeStyle=P.a;c.lineWidth=2;c.stroke();c.setLineDash([]);dt(x0,62,6,P.a);dt(x1,62,6,P.a);dt(mix(x0,x1,k),y(k),7,P.m)});
+add('end',9.5,(W,H,t)=>{const u=t%11,v=W<640,zw=v?W/2:W/4,zh=v?H/2:H,Z=i=>v?[(i%2)*zw,Math.floor(i/2)*zh]:[i*zw,0],hot=[1,4],cap=['Read the document','Chunk and embed','Dense + BM25 search','Rerank and answer'],B=[0,2,4.200,6.800];
+const ax=i=>{const[x,y]=Z(i),g=ez(sg(u,B[i+1]-.500,B[i+1])),X=x+zw,Y=y+92;ln(X-13,Y,X+13,Y,P.line,2);if(g){ln(X-13,Y,X-13+26*g,Y,P.m,2.500);if(g===1){ln(X+6,Y-6,X+13,Y,P.m,2.500);ln(X+6,Y+6,X+13,Y,P.m,2.500)}}};(v?[0,2]:[0,1,2]).forEach(ax);
+cap.forEach((n,i)=>{const[x,y]=Z(i),on=u>=B[i];tx(n,x+zw/2,y+184,on?P.ink:P.soft,'center',v?13:16,700)});
+{const cx=zw/2,w=104,x=cx-w/2;bx(x+10,14,w,146,8,P.card,P.line);bx(x,22,w,146,8,P.card,P.a,2);for(let k=0;k<6;k++)for(let l=0;l<2;l++){const yy=36+k*21+l*8,done=u>.300+k*.250;bx(x+12,yy,(l?56:80)-(k%3)*8,4,2,done?(hot.includes(k)&&u>6?P.m:P.a):P.line)}const sy=28+134*sg(u,.200,1.800);if(u<1.900)ln(x-8,sy,x+w+8,sy,P.m,3)}
+{const[x,y]=Z(1),cx=x+zw/2;for(let k=0;k<6;k++){const g=ez(sg(u,2+k*.200,2.700+k*.200)),X=cx-(v?66:78),Y=y+24+k*24;al(g,()=>{const on=hot.includes(k)&&u>6;bx(X-(1-g)*40,Y,v?46:58,17,4,P.card,on?P.m:P.a,on?2.500:1.500);bx(X+7-(1-g)*40,Y+7,v?28:38,3,1,on?P.m:P.a);for(let q=0;q<5;q++){const h=sg(u,2.700+k*.200+q*.050,3+k*.200+q*.050);al(h*(.3+.7*rnd(k*9+q)),()=>bx(X+(v?62:78)+q*15,Y+2,12,13,3,on?P.m:P.a))}})}}
+{const[x,y]=Z(2),cx=x+zw/2,g=sg(u,4.200,4.700),D=Array.from({length:22},(_,k)=>[cx+(rnd(k+7)-.5)*(zw-46),y+62+rnd(k+70)*100]),q=[cx,y+112],top=D.map((p,k)=>[k,Math.hypot(p[0]-q[0],p[1]-q[1])]).sort((a,b)=>a[1]-b[1]).slice(3,6).map(p=>p[0]);const s='What is the notice period?'.slice(0,Math.floor(Math.max(0,u-4.200)*26));al(g,()=>{const w=Math.min(zw-(v?10:30),210);bx(cx-w/2,y+18,w,30,15,P.card,P.m,1.500);tx(s,cx,y+34,P.ink,'center',v?12:14,600)});al(.25+.55*g,()=>D.forEach((p,k)=>{if(!top.includes(k))dt(p[0],p[1],3.500,P.a)}));const h=ez(sg(u,5.500,6.200));top.forEach(k=>{if(h)ln(q[0],q[1],mix(q[0],D[k][0],h),mix(q[1],D[k][1],h),P.m,2);dt(D[k][0],D[k][1],h>=1?7:3.500,h>=1?P.m:P.a)});al(sg(u,5.200,5.500),()=>dt(q[0],q[1],8,P.ink))}
+{const[x,y]=Z(3),w=Math.min(zw-(v?38:24),210),X=x+(zw-w)/2+(v?7:0),g=ez(sg(u,6.800,7.300));al(.35+.65*g,()=>bx(X,y+22,w,146,12,P.card,g>.5?P.m:P.line,g>.5?2:1.500));al(g,()=>{tx('Answer',X+16,y+44,P.m,'left',15,800);const T=v?['The notice','period is','60 days.']:['The notice period','is 60 days.'];let n=Math.floor(Math.max(0,u-7.300)*24);T.forEach((l,k)=>{if(n>0)tx(l.slice(0,n),X+16,y+70+k*23,P.ink,'left',v?15:17,600);n-=l.length});tx('Sample',X+16,y+152,P.soft,'left',13,500)})}});
+// ---------- real estate pipeline ----------
+const ST=[['Raw photos','~300K raw client images, in every size, angle and order.'],['Preprocessing','The raw images are prepared and brought into one consistent form for the models.'],['Clustering','CLIP embeddings group similar photos without any labels, so pictures of the same kind of room sit together.'],['Data creation','The grouped photos become training data: room classes for the classifier and boxes for the amenity detector.'],['Training','ResNet is fine-tuned to classify rooms, and YOLOv8 is fine-tuned to detect amenities.'],['Testing','Room classification reached 94% precision and 93% recall. Amenity detection reached about 90% mAP.'],['Listing','Detected rooms and amenities go to an LLM that writes the property description. It all runs as Django inference APIs.']];
+const RT=['Bedroom','Kitchen','Bathroom','Living room'],RC=[['#dfe6ff','#5b78e6'],['#ffe9c9','#d98a1f'],['#cfeef2','#2b93a3'],['#ffdbe6','#d2456f']];
+const room=(k,x,y,w,h)=>{const[a,b]=RC[k],r=(X,Y,Q,Z,f=b,q=0)=>{c.beginPath();c.roundRect(x+X*w,y+Y*h,Q*w,Z*h,q*w);c.fillStyle=f;c.fill()};c.save();c.beginPath();c.roundRect(x,y,w,h,Math.min(8,w*.08));c.clip();r(0,0,1,1,a);r(0,.76,1,.24,'#0002');
+if(k===0){r(.12,.36,.76,.24,b,.03);r(.1,.56,.8,.26,'#fff',.03);r(.18,.48,.26,.14,'#fff',.03);r(.56,.48,.26,.14,'#fff',.03);r(.1,.66,.8,.16,b,.02)}
+if(k===1){r(.08,.12,.34,.24,b,.02);r(.6,.12,.32,.24,b,.02);r(.08,.52,.84,.07,'#fff');r(.08,.59,.84,.25,b);r(.42,.62,.2,.18,'#0c1540',.02);r(.44,.2,.14,.12,'#fff',.02)}
+if(k===2){r(.1,.54,.62,.28,'#fff',.08);r(.06,.5,.7,.07,b,.03);r(.78,.14,.05,.42,b);r(.66,.14,.17,.05,b);r(.24,.12,.26,.24,'#fff',.03)}
+if(k===3){r(.36,.1,.36,.3,'#fff',.02);r(.53,.1,.02,.3);r(.14,.44,.6,.22,b,.05);r(.08,.56,.72,.24,b,.05);r(.18,.56,.24,.12,'#fff8',.03);r(.46,.56,.24,.12,'#fff8',.03);r(.87,.34,.02,.48);r(.81,.24,.14,.13,'#fff',.03)}c.restore()};
+const NT=20;let cur=0,t0=-9,play=!calm,hold=6.5,now=0;
+const tgt=(s,i,W,H)=>{const k=i%4,j=Math.floor(i/4),m=W<600;if(s<0)return[W*rnd(i+3),-70,60,45,1,0];
+if(s===0){const z=mix(m?40:52,m?70:100,rnd(i+60)),gx=m?4:7,gy=Math.ceil(NT/gx);return[W*((i%gx+.5)/gx)+(rnd(i)-.5)*30,H*((Math.floor(i/gx)+.5)/gy)*.92+8+(rnd(i+20)-.5)*24,z,z*mix(.6,1.100,rnd(i+80)),(rnd(i+41)-.5)*.7,1]}
+if(s===1){const gx=m?4:7,gy=Math.ceil(NT/gx),z=Math.min(W/gx*.78,(H/gy)*.95);return[W*((i%gx+.5)/gx),H*((Math.floor(i/gx)+.5)/gy),z,z*.75,0,1]}
+const cx=m?[.27,.73,.27,.73][k]*W:W*(.14+k*.24),cy=m?[.25,.25,.75,.75][k]*H:H*.47;
+if(s===2){const a=j*1.257+k,R=m?38:58;return[cx+R*Math.cos(a),cy+R*Math.sin(a)*.9,m?40:58,m?30:43,0,1]}
+if(s===3)return[cx+(j-2)*7,cy-(m?14:10)+(2-j)*7,m?96:140,m?72:105,0,1];
+return[W*.02,H/2,10,8,0,0]};
+add('pv',0,(W,H,tt)=>{now=tt;let d=calm?9:tt-t0;if(play&&d>hold&&!calm){go((cur+1)%7);d=0}const m=W<600,s=cur;
+if(s===2)al(sg(d,1.200,1.800),()=>RT.forEach((n,k)=>{const cx=m?[.27,.73,.27,.73][k]*W:W*(.14+k*.24),cy=m?[.25,.25,.75,.75][k]*H:H*.47;c.beginPath();c.ellipse(cx,cy,m?68:102,m?66:94,0,0,7);c.setLineDash([5,6]);c.strokeStyle=RC[k][1];c.lineWidth=2;c.stroke();c.setLineDash([]);tx('Group '+'ABCD'[k],cx,cy+(m?80:114),P.ink,'center',15,700)}));
+if(s<5)for(let i=0;i<NT;i++){const e=ez(sg(d,i*.03,i*.03+1)),A=tgt(s-1,i,W,H),B=tgt(s,i,W,H),v=A.map((a,q)=>mix(a,B[q],e));al(v[5],()=>{c.save();c.translate(v[0],v[1]);c.rotate(v[4]);bx(-v[2]/2-3,-v[3]/2-3,v[2]+6,v[3]+6,8,P.card,P.line,1);room(i%4,-v[2]/2,-v[3]/2,v[2],v[3]);c.restore()})}
+if(s===1&&d>1.500){const x=((d-1.500)/2.200)*W;if(x<W+20){al(.18,()=>bx(x-60,0,60,H,0,P.m));ln(x,0,x,H,P.m,3)}for(let i=0;i<NT;i++){const v=tgt(1,i,W,H);if(x>v[0])tx('✓',v[0]+v[2]/2-9,v[1]-v[3]/2+10,P.m,'center',16,800)}}
+if(s===3)al(sg(d,1.300,1.900),()=>RT.forEach((n,k)=>{const v=tgt(3,16+k,W,H);c.setLineDash([]);bx(v[0]-v[2]*.42,v[1]-v[3]*.04,v[2]*.8,v[3]*.42,4,null,P.m,2.500);const w=m?100:116;bx(v[0]-14-w/2,v[1]+v[3]/2+22,w,28,14,P.a);tx(n,v[0]-14,v[1]+v[3]/2+37,P.card,'center',14,700)}));
+if(s===4)al(sg(d,.7,1.200),()=>{const net=(x,y,w,h,col,name)=>{const L=[3,5,5,2],N=L.map((n,i)=>Array.from({length:n},(_,j)=>[x+w*i/3,y+h*(.5+(j-(n-1)/2)*.2)])),f=(tt*.9)%3,li=Math.floor(f);for(let i=0;i<3;i++)for(const a of N[i])for(const b of N[i+1])ln(a[0],a[1],b[0],b[1],P.line,1.200);for(const a of N[li])for(let q=0;q<2;q++){const b=N[li+1][Math.floor(rnd(a[1]+q)*N[li+1].length)];dt(mix(a[0],b[0],f-li),mix(a[1],b[1],f-li),3,col)}N.flat().forEach(p=>dt(p[0],p[1],6,col));tx(name,x+w/2,y+h+8,P.ink,'center',15,700)};
+const w=m?W*.34:W*.22,h=m?130:200,y=m?14:50;net(W*(m?.09:.05),y,w,h,P.a,m?'ResNet':'ResNet, rooms');net(W*(m?.57:.37),y,w,h,P.m,m?'YOLOv8':'YOLOv8, amenities');
+const gx=m?30:W*.69,gy=m?200:60,gw=m?W-60:W*.26,gh=m?140:190;ln(gx,gy,gx,gy+gh,P.soft);ln(gx,gy+gh,gx+gw,gy+gh,P.soft);const p=sg(d,1,5.500);[P.a,P.m].forEach((col,j)=>{c.beginPath();for(let i=0;i<=80*p;i++){const v=i/80,yy=gy+gh*(1-(.1+.8*Math.exp(-(j?3.200:4.500)*v)+.05*(rnd(i+j*200)-.5)*(1-v)));i?c.lineTo(gx+gw*v,yy):c.moveTo(gx,yy)}c.strokeStyle=col;c.lineWidth=2.500;c.stroke()});tx('Training loss (illustration)',gx+gw/2,gy+gh+20,P.soft,'center',14)});
+if(s===5)al(sg(d,.1,.6),()=>{const w=m?Math.min(W-40,250):Math.min(W*.42,380),h=w*(m?.62:.74),x=m?(W-w)/2:W*.05,y=m?14:(H-h)/2;room(3,x,y,w,h);[[.34,.07,.4,.36,'window'],[.05,.42,.78,.41,'sofa'],[.79,.21,.18,.64,'lamp']].forEach((b,i)=>al(sg(d,.9+i*.500,1.200+i*.500),()=>{bx(x+b[0]*w,y+b[1]*h,b[2]*w,b[3]*h,4,null,'#d01553',3);const q=b[4].length*8+14;bx(x+b[0]*w,y+b[1]*h,q,20,3,'#d01553');tx(b[4],x+b[0]*w+q/2,y+b[1]*h+11,'#fff','center',13,700)}));
+const X=m?24:W*.55,Q=m?W-48:W*.4,Y=m?h+44:H*.2;[['Room precision',94,''],['Room recall',93,''],['Amenity mAP',90,'~']].forEach((r,i)=>{const yy=Y+i*(m?58:78),g=ez(sg(d,1.200+i*.3,2.600+i*.3));tx(r[0],X,yy,P.ink,'left',16,700);tx(r[2]+Math.round(r[1]*g)+'%',X+Q,yy,P.m,'right',m?20:26,800);bx(X,yy+16,Q,12,6,P.card);if(g>.02)bx(X,yy+16,Q*r[1]/100*g,12,6,P.m)})});
+if(s===6)al(sg(d,.1,.6),()=>{const w=m?W/4-12:W*.17,h=w*.75;for(let k=0;k<4;k++){const e=ez(sg(d,.2+k*.200,.9+k*.200)),x=m?8+k*(w+10):W*.05+(k%2)*(w+12),y=m?20:H/2-h-6+Math.floor(k/2)*(h+12);al(e,()=>room(k,x,y+(1-e)*30,w,h))}
+const X=m?16:W*.5,Y=m?h+48:46,Q=m?W-32:W*.45,Z=m?H-h-66:H-92;bx(X,Y,Q,Z,16,P.card,P.a,2);tx('Property description',X+20,Y+28,P.m,'left',17,800);const words='A bright home with a comfortable bedroom, a fitted kitchen with a hob, a bathroom with a tub, and a living room with a sofa and a large window.'.slice(0,Math.floor(Math.max(0,d-1.400)*42)).split(' ');c.font=`500 ${m?16:18}px ${F}`;let l='',y=Y+62;for(const o of words){c.font=`500 ${m?16:18}px ${F}`;if(c.measureText(l+o).width>Q-40){tx(l,X+20,y,P.ink,'left',m?16:18,500);l='';y+=27}l+=o+' '}tx(l,X+20,y,P.ink,'left',m?16:18,500);tx('Sample text',X+20,Y+Z-18,P.soft,'left',13,500)})});
+const say=()=>{$('pt').textContent=ST[cur][0];$('pd').textContent=ST[cur][1];[...$('steps').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===cur))};
+const go=i=>{cur=i;t0=now;say();if(calm)still()};
+$('steps').innerHTML=ST.map(s=>`<button>${s[0]}</button>`).join('');$('steps').onclick=e=>{const i=[...$('steps').children].indexOf(e.target.closest('button'));if(i>=0){hold=12;now=clock;go(i)}};
+$('pp').onclick=()=>{play=!play;hold=6.500;if(play)t0=now;$('pp').textContent=play?'Pause':'Play'};if(calm)$('pp').hidden=true;
+// ---------- run only what is on screen ----------
+let clock=0;const still=()=>S.forEach(s=>paint(s,s.still));const seen=new IntersectionObserver(l=>l.forEach(e=>{const s=S.find(s=>s.el===e.target);s.on=e.isIntersecting;if(s.on&&s.el.id==='pv'&&t0<0){t0=now=clock}}),{rootMargin:'60px'});S.forEach(s=>seen.observe(s.el));say();
+if(calm){cur=2;say();const rs=new ResizeObserver(still);rs.observe(document.body);document.fonts?.ready.then(still)}else{let last=performance.now();const loop=n=>{clock+=Math.max(0,Math.min(.1,(n-last)/1000));last=n;for(const s of S)if(s.on)paint(s,clock);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+const theme=()=>{pal();if(calm)still()};new MutationObserver(theme).observe(root,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
+try{const s=localStorage.getItem('theme');if(s)root.dataset.theme=s}catch{}
+$('theme').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch{}};
+// ---------- typing, counters, section markers ----------
+if(!calm){const N=$('name'),full='Shriram Gupta';let i=1;const ty=()=>{N.innerHTML=full.slice(0,Math.min(i,8))+(i>8?`<b>${full.slice(8,i)}</b>`:'');if(i++<full.length)setTimeout(ty,75)};ty();
+const L=['agentic RAG','multi-agent systems','hybrid retrieval','LLM evaluation','computer vision'];let k=0,n=L[0].length,dir=-1;const step=()=>{n+=dir;$('type').textContent=L[k].slice(0,n);let w=dir>0?60:30;if(n===L[k].length&&dir>0){dir=-1;w=2200}else if(!n){k=(k+1)%L.length;dir=1;w=250}setTimeout(step,w)};setTimeout(step,2500);
+const nu=new IntersectionObserver(l=>l.forEach(e=>{if(!e.isIntersecting)return;nu.unobserve(e.target);const el=e.target;if(el.dataset.n){const s=performance.now(),f=x=>{const g=cl((x-s)/1300);el.textContent=Math.round(el.dataset.n*(1-(1-g)**3))+el.dataset.s;if(g<1)requestAnimationFrame(f)};requestAnimationFrame(f)}else el.classList.add('go2')}));document.querySelectorAll('.n,.bars').forEach(e=>nu.observe(e))}
+const secs=[...document.querySelectorAll('main section')],nm={home:'Intro',impact:'Impact',experience:'Experience',projects:'Projects',vision:'Computer vision',more:'More work',skills:'Education and skills',contact:'Contact'};$('side').innerHTML=secs.map(s=>`<a href="#${s.id}" aria-label="${nm[s.id]}" title="${nm[s.id]}"></a>`).join('');
+const mk=()=>{let a=secs[0].id;for(const s of secs)if(s.getBoundingClientRect().top<innerHeight*.4)a=s.id;if(innerHeight+scrollY>root.scrollHeight-4)a='contact';document.querySelectorAll('header nav a,#side a').forEach(x=>x.classList.toggle('on',x.hash==='#'+a))};addEventListener('scroll',mk,{passive:true});mk();
+$('copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('shriramgupta87@gmail.com');b.textContent='Copied'}catch{b.textContent='Select it'}setTimeout(()=>b.textContent='Copy',2000)};
+{
+// resume passages: [title, text, topic, section link]
+const D=[
+['RBOT reranking','Integrated ColBERT MaxSim late interaction into the MiniLM reranker, improving answer relevance by about 10%.',0,'projects'],
+['RBOT latency','Cut end-to-end latency from about 50s to 25s under concurrent load with parallel retrieval and pipeline-level optimization.',0,'projects'],
+['RBOT chunking','Chunking strategies scored on coherence, separation and size; with query decomposition, raised Context Recall and Precision by about 5%.',0,'projects'],
+['Chatbot hybrid retrieval','Combined dense and BM25 hybrid retrieval with reranking, improving Recall@5 from 71% to 84%.',0,'projects'],
+['Chatbot ingestion','Whisper transcription for videos plus document and webpage parsing, chunked and embedded in Qdrant and Weaviate.',0,'projects'],
+['RBOT agents','Planner, retrieval and execution agents over 700K+ documents for concurrent enterprise users.',1,'projects'],
+['Banking recall agents','Supervisor and worker multi-agent architecture in LangGraph and PydanticAI; 60% less manual effort, 75% faster case processing.',1,'projects'],
+['MCP server','Multi-agent workflows with LangChain, LangGraph and MCP, with an MCP server exposing 4 services as agent-callable tools.',1,'experience'],
+['Room classification','Fine-tuned ResNet on 300K raw client images: 94% precision and 93% recall. A computer vision model for rooms.',2,'vision'],
+['Amenity detection','Fine-tuned YOLOv8 for amenity object detection in property images, reaching about 90% mAP. Computer vision.',2,'vision'],
+['Photo clustering','CLIP embeddings for unsupervised image clustering, grouping and organizing property photos.',2,'vision'],
+['Real estate pipeline','End-to-end computer vision pipeline on 300K photos: preprocessing, clustering, data creation, training, testing and property listing.',2,'vision'],
+['Telemetry','End-to-end telemetry across production LLM pipelines to monitor token usage, latency, cost and retrieval metrics.',3,'experience'],
+['RAG evaluation','Evaluated the RAG pipeline with RAGAS and DeepEval on faithfulness, answer relevance and Context Recall and Precision.',3,'projects'],
+['Security posture analyzer','Fine-tuned embeddings, query classification and sub-query decomposition improved Context Recall from 60% to 75%.',3,'experience'],
+['Natural language to SQL','MySQL chatbot with schema retrieval, self-correcting SQL and guardrails, plus LLM Q&A over Excel data.',4,'experience'],
+['Education','M.Sc Physics from the Indian Institute of Technology (IIT) Delhi, 2020 to 2022, CGPA 8.43 out of 10. Degree and study.',5,'skills'],
+['Current role','AI Engineer at Evalueserve, Bengaluru, since August 2025. Before that, AI/ML Engineer at SapidBlue, 2022 to 2025. Work experience and job.',5,'experience']];
+const TP=['Retrieval','Agents','Vision','Evaluation','Data Q&A','Background'],C=[[125,105],[385,95],[440,265],[345,410],[165,420],[75,280]];
+const stop=new Set('a an the and or of on in to for with did do does you your i my me is are was were how what which have has from at by about it this that used use tell work worked where who when can been'.split(' '));
+const tok=s=>(s.toLowerCase().match(/[a-z0-9]+/g)||[]).filter(w=>!stop.has(w)).map(w=>w.replace(/(ing|ed|es|s)$/,(m,_,i)=>i>3?'':m).replace(/e$/,(m,i)=>i>3?'':m));
+const docs=D.map(d=>tok(d[0]+' '+d[1])),avg=docs.reduce((a,d)=>a+d.length,0)/docs.length;
+const rank=q=>{const w=[...new Set(tok(q))];return docs.map((d,i)=>[i,w.reduce((s,t)=>{const f=d.filter(x=>x===t).length;if(!f)return s;const n=docs.filter(x=>x.includes(t)).length;return s+Math.log(1+(docs.length-n+.5)/(n+.5))*f*2.5/(f+1.5*(.25+.75*d.length/avg))},0)]).filter(r=>r[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,3)};
+const at={},pos=D.map(d=>{const k=at[d[2]]=(at[d[2]]??-1)+1,a=k*1.257+.5;return[C[d[2]][0]+34*Math.cos(a),C[d[2]][1]+34*Math.sin(a)]});
+const show=()=>{const r=rank($('q').value),on=new Set(r.map(x=>x[0]));
+$('out').innerHTML=r.length?r.map(([i,s])=>`<li><b><a href="#${D[i][3]}">${D[i][0]}</a><span>score ${s.toFixed(1)}</span></b><p>${D[i][1].replace(/&/g,'&amp;')}</p></li>`).join(''):'<li><b>No match in my resume</b><p>Try a tool, a method or a company name, or email me the question.</p></li>';
+$('map').innerHTML=r.map(([i])=>`<line x1="260" y1="255" x2="${pos[i][0]}" y2="${pos[i][1]}"/>`).join('')+pos.map((p,i)=>`<circle class="${on.has(i)?'on':''}" cx="${p[0]}" cy="${p[1]}" r="${on.has(i)?13:9}"/>`).join('')+TP.map((t,i)=>`<text x="${C[i][0]}" y="${C[i][1]-56}">${t.replace('&','&amp;')}</text>`).join('')+'<circle class="q" cx="260" cy="255" r="16"/><text x="260" y="296">Question</text>'};
+$('pre').innerHTML=['Computer vision experience?','Which agents have you built?','How do you evaluate RAG?','Where did you study?'].map(t=>`<button type="button">${t}</button>`).join('');
+$('pre').onclick=e=>{if(e.target.tagName==='BUTTON'){$('q').value=e.target.textContent;show()}};
+$('f').onsubmit=e=>{e.preventDefault();show()};show();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({q:$('q').value}));hot?.ready?.(d=>{if(d?.q){$('q').value=d.q;show()}});
+}
+}
+</script></body></html>
